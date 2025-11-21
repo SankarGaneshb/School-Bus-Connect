@@ -1,0 +1,7 @@
+{
+  "name": "School Bus Connect",
+  "description": "Real-time school bus tracking and attendance management system. Parents can manage pickup status to optimize the driver's route.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
